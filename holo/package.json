@@ -4,7 +4,7 @@
   "description": "Hologram exploded-view loops of the 3D-printed cases, rendered headless.",
   "type": "module",
   "dependencies": {
-    "playwright-core": "1.56.1",
+    "playwright-core": "1.66.0",
     "three": "0.180.0"
   }
 }
