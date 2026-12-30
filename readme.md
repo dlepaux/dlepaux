@@ -64,7 +64,7 @@ Parametric cases in OpenSCAD, printed and tested. Each loop is rendered from the
 
 **By volume** (public + private repos)
 
-![Top Languages](https://stats.lepaux.com/api/top-langs/?username=dlepaux&count_private=true&layout=compact&hide=html,css&theme=github_dark&card_width=846&v=2)
+![Top Languages](assets/top-languages.svg)
 
 ---
 

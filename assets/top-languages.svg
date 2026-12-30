@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="165" viewBox="0 0 846 165" role="img" aria-label="Most used languages: Rust 47.7%, TypeScript 22.7%, Python 11.8%, Shell 10.7%, PLpgSQL 3.7%, JavaScript 3.4%">
+<style>text{font-family:'Segoe UI',Ubuntu,Sans-Serif}.title{font-size:18px;font-weight:600;fill:#58A6FF}.lang{font-size:11px;fill:#C3D1D9}</style>
+<rect x="0.5" y="0.5" width="845" height="164" rx="4.5" fill="#0D1117" stroke="#30363d"/>
+<text x="25" y="35" class="title">Most Used Languages</text>
+<clipPath id="bar"><rect width="796" height="8" rx="4"/></clipPath>
+<g transform="translate(25,50)" clip-path="url(#bar)">
+<rect x="0.00" width="379.69" height="8" fill="#dea584"/>
+<rect x="379.69" width="180.69" height="8" fill="#3178c6"/>
+<rect x="560.38" width="93.93" height="8" fill="#3572A5"/>
+<rect x="654.31" width="85.17" height="8" fill="#89e051"/>
+<rect x="739.48" width="29.45" height="8" fill="#336790"/>
+<rect x="768.93" width="27.06" height="8" fill="#f1e05a"/>
+</g>
+<circle cx="30" cy="81" r="5" fill="#dea584"/><text x="40" y="85" class="lang">Rust 47.7%</text>
+<circle cx="428" cy="81" r="5" fill="#3178c6"/><text x="438" y="85" class="lang">TypeScript 22.7%</text>
+<circle cx="30" cy="106" r="5" fill="#3572A5"/><text x="40" y="110" class="lang">Python 11.8%</text>
+<circle cx="428" cy="106" r="5" fill="#89e051"/><text x="438" y="110" class="lang">Shell 10.7%</text>
+<circle cx="30" cy="131" r="5" fill="#336790"/><text x="40" y="135" class="lang">PLpgSQL 3.7%</text>
+<circle cx="428" cy="131" r="5" fill="#f1e05a"/><text x="438" y="135" class="lang">JavaScript 3.4%</text>
+</svg>
